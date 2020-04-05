@@ -60,6 +60,7 @@ _Consider the parameter only for set's Methods yeah i'm lazy_
 * .on("Drop", Weapon, Character)
 
 ex: `wep:SetLocation(Vector(1, 2, 3))`
+
 ex: `Weapon:on("PickUp", function(wep, pla) my_code_here... end)`
 
 **Player**
