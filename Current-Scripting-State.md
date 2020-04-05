@@ -49,6 +49,8 @@ ALL Actors trigger the following events
 * .on("Spawn", _entity_)
 * .on("Destroy", _entity_)
 
+MOST of entities have `entity:Destroy()`
+
 _Consider the parameter only for set's Methods yeah i'm lazy_
 ### Server
 
