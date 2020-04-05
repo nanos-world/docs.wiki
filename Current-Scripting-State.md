@@ -14,6 +14,23 @@
 
 ## Classes:
 
+### Shared
+**Vector**
+* X
+* Y
+* Z
+
+**Rotator**
+* Pitch
+* Yaw
+* Roll
+
+**Color**
+* R
+* G
+* B
+
+_Consider the parameter only for set's Methods yeah i'm lazy_
 ### Server
 
 **Weapon**
@@ -31,6 +48,11 @@
 **Grenade**
 * Get/SetLocation(Vector)
 * Get/SetRotation(Rotator)
+* BaseDamage - _property/number_
+* MinimumDamage - _property/number_
+* DamageInnerRadius - _property/number_
+* DamageFalloff - _property/number_
+* TimeToExplode- _property/number_
 
 **Prop**
 * Get/SetLocation(Vector)
@@ -39,11 +61,11 @@
 **Vehicle**
 * Get/SetLocation(Vector)
 * Get/SetRotation(Rotator)
-* SetBodyColor()
-* SetBodyRoughness()
-* SetGlassColor()
-* SetGlassOpacity()
-* SetLightColor()
+* SetBodyColor(Color)
+* SetBodyRoughness(number)
+* SetGlassColor(Color)
+* SetGlassOpacity(number)
+* SetLightColor(Color)
 
 
 **Server**
