@@ -49,6 +49,7 @@ _Consider the parameter only for set's Methods yeah i'm lazy_
 ### Server
 
 **Weapon**
+
 * Get/SetLocation(Vector)
 * Get/SetRotation(Rotator)
 * Get/SetAmmoClip(number)
@@ -64,10 +65,12 @@ ex: `wep:SetLocation(Vector(1, 2, 3))`
 ex: `Weapon:on("PickUp", function(wep, pla) my_code_here... end)`
 
 **Player**
+
 * Get/SetLocation(Vector)
 * Get/SetRotation(Rotator)
 
 **Grenade**
+
 * Get/SetLocation(Vector)
 * Get/SetRotation(Rotator)
 * BaseDamage - _property/number_
@@ -77,6 +80,7 @@ ex: `Weapon:on("PickUp", function(wep, pla) my_code_here... end)`
 * TimeToExplode- _property/number_
 
 **Character**
+
 * Get/SetLocation(Vector)
 * Get/SetRotation(Rotator)
 
@@ -87,10 +91,12 @@ ex: `Weapon:on("PickUp", function(wep, pla) my_code_here... end)`
 
 
 **Prop**
+
 * Get/SetLocation(Vector)
 * Get/SetRotation(Rotator)
 
 **Vehicle**
+
 * Get/SetLocation(Vector)
 * Get/SetRotation(Rotator)
 * SetBodyColor(Color)
