@@ -30,6 +30,21 @@
 * G
 * B
 
+**Package** - _namespace_
+* GetName()
+* Require() _to include new .lua files_
+
+ex: `Package.Require("my_lua_2_.lua")`
+
+**NanosWorld** - _namespace_
+
+* Player[] GetPlayers()
+* Vehicle[] GetVehicles()
+* Prop[] GetProps()
+* Weapon[] GetWeapons()
+
+ex: `NanosWorld.GetPlayers()`
+
 _Consider the parameter only for set's Methods yeah i'm lazy_
 ### Server
 
@@ -40,6 +55,12 @@ _Consider the parameter only for set's Methods yeah i'm lazy_
 * Get/SetAmmoBag(number)
 * BaseDamage - _property/number_
 * ClipCapacity - _property/number_
+
+* .on("PickUp", Weapon, Character)
+* .on("Drop", Weapon, Character)
+
+ex: `wep:SetLocation(Vector(1, 2, 3))`
+ex: `Weapon:on("PickUp", function(wep, pla) my_code_here... end)`
 
 **Player**
 * Get/SetLocation(Vector)
@@ -53,6 +74,16 @@ _Consider the parameter only for set's Methods yeah i'm lazy_
 * DamageInnerRadius - _property/number_
 * DamageFalloff - _property/number_
 * TimeToExplode- _property/number_
+
+**Character**
+* Get/SetLocation(Vector)
+* Get/SetRotation(Rotator)
+
+* .on("PickUpItem", Character, Item)
+* .on("DropItem", Character, Item)
+* .on("EnterVehicle", Character, Vehicle)
+* .on("LeaveVehicle", Character, Vehicle)
+
 
 **Prop**
 * Get/SetLocation(Vector)
@@ -70,3 +101,6 @@ _Consider the parameter only for set's Methods yeah i'm lazy_
 
 **Server**
 
+* .on("Start")
+* .on("Stop")
+* .on("Tick")
