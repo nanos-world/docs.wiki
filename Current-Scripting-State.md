@@ -45,6 +45,10 @@ ex: `Package.Require("my_lua_2_.lua")`
 
 ex: `NanosWorld.GetPlayers()`
 
+ALL Actors trigger the following events 
+* .on("Spawn", _entity_)
+* .on("Destroy", _entity_)
+
 _Consider the parameter only for set's Methods yeah i'm lazy_
 ### Server
 
