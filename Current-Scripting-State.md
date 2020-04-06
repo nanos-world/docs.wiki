@@ -94,6 +94,10 @@ ex: `Weapon:on("PickUp", function(wep, pla) my_code_here... end)`
 
 * Get/SetLocation(Vector)
 * Get/SetRotation(Rotator)
+* PickUpWeapon(Weapon)
+* PickUpGrenade(Grenade)
+* PickUpItem(Item)
+* Drop()
 
 * .on("PickUpItem", Character, Item)
 * .on("DropItem", Character, Item)
@@ -104,7 +108,8 @@ ex: `Weapon:on("PickUp", function(wep, pla) my_code_here... end)`
 **Prop**
 
 * Get/SetLocation(Vector)
-* Get/SetRotation(Rotator)
+* Get/SetRotation
+(Rotator)
 
 **Vehicle**
 
