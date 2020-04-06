@@ -21,19 +21,23 @@
 
 ### Shared
 **Vector**
-* X
-* Y
-* Z
+* X, Y, Z
+
+* number Distance(Vector) - Sqrt Distance
+* number SizeSquared()
+* number Size()
+* Vector Sub(Vector)
+* Vector Add(Vector)
+* Vector Mul(Vector)
+* Vector Div(Vector)
+* bool Equals(Vector)
+* Vector CrossProduct(Vector)
 
 **Rotator**
-* Pitch
-* Yaw
-* Roll
+* Pitch, Yaw, Roll
 
 **Color**
-* R
-* G
-* B
+* R, G, B
 
 **Package** - _namespace_
 * GetName()
