@@ -1,5 +1,9 @@
 # WIP
 
+## Console Commands:
+`package run [package_name] [lua_code]`
+`package reload [package_name]`
+
 ## Scripts folder structure:
 
 * NanosWorldServer.exe
