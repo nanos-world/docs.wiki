@@ -23,16 +23,6 @@
 **Vector**
 * X, Y, Z
 
-* number Distance(Vector) - Sqrt Distance
-* number SizeSquared()
-* number Size()
-* Vector Sub(Vector)
-* Vector Add(Vector)
-* Vector Mul(Vector)
-* Vector Div(Vector)
-* bool Equals(Vector)
-* Vector CrossProduct(Vector)
-
 **Rotator**
 * Pitch, Yaw, Roll
 
