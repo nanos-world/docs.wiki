@@ -92,11 +92,16 @@ ex: `Weapon:on("PickUp", function(wep, pla) my_code_here... end)`
 * PickUpGrenade(Grenade)
 * PickUpItem(Item)
 * Drop()
+* SetRagdollMode(bool)
+* SetViewMode(number) - 0-3
+* RandomizeCustomization()
 
 * .on("PickUpItem", Character, Item)
 * .on("DropItem", Character, Item)
 * .on("EnterVehicle", Character, Vehicle)
 * .on("LeaveVehicle", Character, Vehicle)
+* .on("Respawn", Character)
+* .on("TakeDamage", Character, number, string) - Damage, BoneName
 
 
 **Prop**
