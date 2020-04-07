@@ -96,6 +96,8 @@ ex: `Weapon:on("PickUp", function(wep, pla) my_code_here... end)`
 * SetViewMode(number) - 0-3
 * RandomizeCustomization()
 
+* Health - property, sets under 0 will kill, sets above 0 will respawn
+
 * .on("PickUpItem", Character, Item)
 * .on("DropItem", Character, Item)
 * .on("EnterVehicle", Character, Vehicle)
