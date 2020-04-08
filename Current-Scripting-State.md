@@ -59,8 +59,8 @@ _Consider the parameter only for set's Methods yeah i'm lazy_
 * Get/SetRotation(Rotator)
 * GetAssetName()
 
-* .on("PickUp", Weapon, Character)
-* .on("Drop", Weapon, Character)
+* .on("PickUp", Item, Character)
+* .on("Drop", Item, Character)
 
 **Weapon**
 
