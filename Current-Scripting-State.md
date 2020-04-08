@@ -53,12 +53,22 @@ MOST of entities have `entity:Destroy()`
 _Consider the parameter only for set's Methods yeah i'm lazy_
 ### Server
 
+**Item**
+
+* Get/SetLocation(Vector)
+* Get/SetRotation(Rotator)
+* GetAssetName()
+
+* .on("PickUp", Weapon, Character)
+* .on("Drop", Weapon, Character)
+
 **Weapon**
 
 * Get/SetLocation(Vector)
 * Get/SetRotation(Rotator)
 * Get/SetAmmoClip(number)
 * Get/SetAmmoBag(number)
+* GetAssetName()
 * BaseDamage - _property/number_
 * ClipCapacity - _property/number_
 
@@ -73,11 +83,13 @@ ex: `Weapon:on("PickUp", function(wep, pla) my_code_here... end)`
 
 * Get/SetLocation(Vector)
 * Get/SetRotation(Rotator)
+* GetPing()
 
 **Grenade**
 
 * Get/SetLocation(Vector)
 * Get/SetRotation(Rotator)
+* GetAssetName()
 * BaseDamage - _property/number_
 * MinimumDamage - _property/number_
 * DamageInnerRadius - _property/number_
@@ -95,6 +107,9 @@ ex: `Weapon:on("PickUp", function(wep, pla) my_code_here... end)`
 * SetRagdollMode(bool)
 * SetViewMode(number) - 0-3
 * RandomizeCustomization()
+* LeaveVehicle()
+* SetMovementEnabled(bool)
+* IsMovementEnabled()
 
 * Health - property, sets under 0 will kill, sets above 0 will respawn
 
@@ -103,6 +118,7 @@ ex: `Weapon:on("PickUp", function(wep, pla) my_code_here... end)`
 * .on("EnterVehicle", Character, Vehicle)
 * .on("LeaveVehicle", Character, Vehicle)
 * .on("Respawn", Character)
+* .on("Death", Character)
 * .on("TakeDamage", Character, number, string) - Damage, BoneName
 
 
@@ -116,11 +132,14 @@ ex: `Weapon:on("PickUp", function(wep, pla) my_code_here... end)`
 
 * Get/SetLocation(Vector)
 * Get/SetRotation(Rotator)
+* GetAssetName()
 * SetBodyColor(Color)
 * SetBodyRoughness(number)
 * SetGlassColor(Color)
 * SetGlassOpacity(number)
 * SetLightColor(Color)
+* GetPassengers()
+* Horn(bool)
 
 
 **Server**
