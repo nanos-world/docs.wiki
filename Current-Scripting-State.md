@@ -74,6 +74,7 @@ _Consider the parameter only for set's Methods yeah i'm lazy_
 
 * .on("PickUp", Weapon, Character)
 * .on("Drop", Weapon, Character)
+* .on("Fire", Weapon, Character)
 
 ex: `wep:SetLocation(Vector(1, 2, 3))`
 
@@ -120,6 +121,7 @@ ex: `Weapon:on("PickUp", function(wep, pla) my_code_here... end)`
 * .on("Respawn", Character)
 * .on("Death", Character)
 * .on("TakeDamage", Character, number, string) - Damage, BoneName
+* .on("Fire", Character, Weapon)
 
 
 **Prop**
