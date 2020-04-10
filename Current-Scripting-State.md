@@ -109,8 +109,12 @@ ex: `Weapon:on("PickUp", function(wep, pla) my_code_here... end)`
 * SetViewMode(number) - 0-3
 * RandomizeCustomization()
 * LeaveVehicle()
+* EnterVehicle(Vehicle, int Seat)
 * SetMovementEnabled(bool)
 * IsMovementEnabled()
+* SetMorphTarget(number, number) - ID, Value
+* SetScalarParameter(number, number) - ID, Value
+* SetVectorParameter(number, Vector) - ID, Value
 
 * Health - property, sets under 0 will kill, sets above 0 will respawn
 
@@ -149,3 +153,55 @@ ex: `Weapon:on("PickUp", function(wep, pla) my_code_here... end)`
 * .on("Start")
 * .on("Stop")
 * .on("Tick")
+
+
+
+## Character's Morph Targets
+
+0	nose1
+1	nose2
+2	brows
+3	mouth
+4	fat
+5	nose3
+6	chin
+7	face
+8	nose4
+9	skinny
+10	jaw
+11	brows2
+12	angry
+13	smirk
+14	smirk2
+15	smirk3
+16	smile
+17	nose6
+18	jaw_forward
+19	lips
+20	lips2
+21	mouth_wide
+22	eyes1
+23	eyes2
+24	eyes3
+25	eyes4
+26	eyes_retraction
+27	lips3
+28	eyes5
+29	nose7
+30	forehead
+31	bodyfat
+
+## Character's Scalar Parameters
+
+0	BaseColorPower
+1	Muscular
+
+## Character's Vector Parameters
+
+0	SkinTone
+1	LipstickTint
+2	BrowsTint
+3	BlushTint
+4	EyeShadowTint
+5	UnderwearTint
+6	HairTint
