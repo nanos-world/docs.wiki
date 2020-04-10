@@ -112,9 +112,12 @@ ex: `Weapon:on("PickUp", function(wep, pla) my_code_here... end)`
 * EnterVehicle(Vehicle, int Seat)
 * SetMovementEnabled(bool)
 * IsMovementEnabled()
-* SetMorphTarget(number, number) - ID, Value
-* SetScalarParameter(number, number) - ID, Value
-* SetVectorParameter(number, Vector) - ID, Value
+* SetMorphTarget(number ID, number Value)
+* SetScalarParameter(number ID, number Value)
+* SetVectorParameter(number ID, Vector Value)
+* GetMorphTarget(number ID)
+* GetScalarParameter(number ID)
+* GetVectorParameter(number ID)
 
 * Health - property, sets under 0 will kill, sets above 0 will respawn
 
