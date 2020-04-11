@@ -106,7 +106,9 @@ ex: `Weapon:on("PickUp", function(wep, pla) my_code_here... end)`
 * PickUpItem(Item)
 * Drop()
 * SetRagdollMode(bool)
+* IsInRagdollMode()
 * SetViewMode(number) - 0-3
+* GetViewMode()
 * RandomizeCustomization()
 * LeaveVehicle()
 * EnterVehicle(Vehicle, int Seat)
