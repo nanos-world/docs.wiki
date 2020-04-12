@@ -120,6 +120,8 @@ ex: `Weapon:on("PickUp", function(wep, pla) my_code_here... end)`
 * GetMorphTarget(number ID)
 * GetScalarParameter(number ID)
 * GetVectorParameter(number ID)
+* SetCollision(number) - 0-2 (0 Normal, 1 StaticOnly, 2 NoCollision)
+* GetCollision()
 
 * Health - property, sets under 0 will kill, sets above 0 will respawn
 
