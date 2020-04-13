@@ -9,13 +9,14 @@
 
 * NanosWorldServer.exe
 * Packages/
-    * Server
-        * Index.lua
-        * OtherFiles.lua
-    * Client
-        * *.lua
-    * Shared
-        * *.lua
+    * My_Package_01/
+        * Server/
+            * Index.lua
+            * OtherFiles.lua
+        * Client/
+            * *.lua
+        * Shared/
+            * *.lua
 
 ## Classes:
 
