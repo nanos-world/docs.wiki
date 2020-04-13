@@ -58,6 +58,8 @@ _Consider the parameter only for set's Methods yeah i'm lazy_
 * Get/SetLocation(Vector)
 * Get/SetRotation(Rotator)
 * GetAssetName()
+* SetCollision(number) - 0-2 (0 Normal, 1 StaticOnly, 2 NoCollision)
+* GetCollision()
 
 * .on("PickUp", Item, Character)
 * .on("Drop", Item, Character)
@@ -69,8 +71,11 @@ _Consider the parameter only for set's Methods yeah i'm lazy_
 * Get/SetAmmoClip(number)
 * Get/SetAmmoBag(number)
 * GetAssetName()
+* SetCollision(number) - 0-2 (0 Normal, 1 StaticOnly, 2 NoCollision)
+* GetCollision()
 * BaseDamage - _property/number_
 * ClipCapacity - _property/number_
+
 
 * .on("PickUp", Weapon, Character)
 * .on("Drop", Weapon, Character)
@@ -96,6 +101,8 @@ ex: `Weapon:on("PickUp", function(wep, pla) my_code_here... end)`
 * DamageInnerRadius - _property/number_
 * DamageFalloff - _property/number_
 * TimeToExplode- _property/number_
+* SetCollision(number) - 0-2 (0 Normal, 1 StaticOnly, 2 NoCollision)
+* GetCollision()
 
 **Character**
 
@@ -140,6 +147,8 @@ ex: `Weapon:on("PickUp", function(wep, pla) my_code_here... end)`
 * Get/SetLocation(Vector)
 * Get/SetRotation(Rotator)
 * GetAssetName()
+* SetCollision(number) - 0-2 (0 Normal, 1 StaticOnly, 2 NoCollision)
+* GetCollision()
 
 **Vehicle**
 
@@ -153,7 +162,8 @@ ex: `Weapon:on("PickUp", function(wep, pla) my_code_here... end)`
 * SetLightColor(Color)
 * GetPassengers()
 * Horn(bool)
-
+* SetCollision(number) - 0-2 (0 Normal, 1 StaticOnly, 2 NoCollision)
+* GetCollision()
 
 **Server**
 
