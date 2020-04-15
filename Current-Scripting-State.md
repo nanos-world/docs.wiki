@@ -24,11 +24,14 @@
 **Vector**
 * X, Y, Z
 
+**Vector2D**
+* X, Y
+
 **Rotator**
 * Pitch, Yaw, Roll
 
 **Color**
-* R, G, B
+* R, G, B, A
 
 **Package** - _namespace_
 * GetName()
