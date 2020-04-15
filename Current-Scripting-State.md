@@ -107,6 +107,10 @@ ex: `Weapon:on("PickUp", function(wep, pla) my_code_here... end)`
 * TimeToExplode- _property/number_
 * SetCollision(number) - 0-2 (0 Normal, 1 StaticOnly, 2 NoCollision)
 * GetCollision()
+* .on("Explode", Weapon, Character)
+* .on("Throw", Weapon, Character)
+* .on("PickUp", Weapon, Character)
+* .on("Drop", Weapon, Character)
 
 **Character**
 
