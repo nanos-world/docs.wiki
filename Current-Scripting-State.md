@@ -94,7 +94,7 @@ ex: `Weapon:on("PickUp", function(wep, pla) my_code_here... end)`
 * Get/SetLocation(Vector)
 * Get/SetRotation(Rotator)
 * GetPing()
-* GetCharacter()
+* GetControlledCharacter()
 
 * .on("Possess", Player, Character)
 
