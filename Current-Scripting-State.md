@@ -123,6 +123,7 @@ ex: `Weapon:on("PickUp", function(wep, pla) my_code_here... end)`
 * PickUpGrenade(Grenade)
 * PickUpItem(Item)
 * Drop()
+* GetVehicle()
 * GetPlayer()
 * SetRagdollMode(bool)
 * IsInRagdollMode()
