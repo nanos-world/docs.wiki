@@ -94,6 +94,9 @@ ex: `Weapon:on("PickUp", function(wep, pla) my_code_here... end)`
 * Get/SetLocation(Vector)
 * Get/SetRotation(Rotator)
 * GetPing()
+* GetCharacter()
+
+* .on("Possess", Player, Character)
 
 **Grenade**
 
@@ -120,6 +123,7 @@ ex: `Weapon:on("PickUp", function(wep, pla) my_code_here... end)`
 * PickUpGrenade(Grenade)
 * PickUpItem(Item)
 * Drop()
+* GetPlayer()
 * SetRagdollMode(bool)
 * IsInRagdollMode()
 * SetViewMode(number) - 0-3
@@ -148,7 +152,7 @@ ex: `Weapon:on("PickUp", function(wep, pla) my_code_here... end)`
 * .on("Death", Character)
 * .on("TakeDamage", Character, number, string) - Damage, BoneName
 * .on("Fire", Character, Weapon)
-
+* .on("Possessed", Character, Player)
 
 **Prop**
 
