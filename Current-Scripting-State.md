@@ -99,6 +99,7 @@ ex: `Weapon:on("PickUp", function(wep, pla) my_code_here... end)`
 * Unpossess()
 
 * .on("Possess", Player, Character)
+* .on("Unpossess", Player, Character)
 
 **Grenade**
 
@@ -156,6 +157,7 @@ ex: `Weapon:on("PickUp", function(wep, pla) my_code_here... end)`
 * .on("TakeDamage", Character, number, string) - Damage, BoneName
 * .on("Fire", Character, Weapon)
 * .on("Possessed", Character, Player)
+* .on("Unpossessed", Character, Player)
 
 **Prop**
 
