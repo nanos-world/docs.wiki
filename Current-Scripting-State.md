@@ -99,7 +99,7 @@ ex: `Weapon:on("PickUp", function(wep, pla) my_code_here... end)`
 * UnPossess()
 
 * .on("Possess", Player, Character)
-* .on("UnPossess", Player, Character)
+* .on("UnPossess", Player, Character, bool bIsPlayerDisconnecting)
 
 **Grenade**
 
@@ -157,7 +157,7 @@ ex: `Weapon:on("PickUp", function(wep, pla) my_code_here... end)`
 * .on("TakeDamage", Character, number, string) - Damage, BoneName
 * .on("Fire", Character, Weapon)
 * .on("Possessed", Character, Player)
-* .on("UnPossessed", Character, Player)
+* .on("UnPossessed", Character, Player, bool bIsPlayerDisconnecting)
 
 **Prop**
 
