@@ -61,6 +61,7 @@ _Consider the parameter only for set's Methods yeah i'm lazy_
 
 * Get/SetLocation(Vector)
 * Get/SetRotation(Rotator)
+* SetInitialLocation(Vector)
 * GetAssetName()
 * SetCollision(number) - 0-2 (0 Normal, 1 StaticOnly, 2 NoCollision)
 * GetCollision()
@@ -72,6 +73,7 @@ _Consider the parameter only for set's Methods yeah i'm lazy_
 
 * Get/SetLocation(Vector)
 * Get/SetRotation(Rotator)
+* SetInitialLocation(Vector)
 * Get/SetAmmoClip(number)
 * Get/SetAmmoBag(number)
 * GetAssetName()
@@ -93,6 +95,7 @@ ex: `Weapon:on("PickUp", function(wep, pla) my_code_here... end)`
 
 * Get/SetLocation(Vector)
 * Get/SetRotation(Rotator)
+* SetInitialLocation(Vector)
 * GetPing()
 * GetControlledCharacter()
 * Possess(Character)
@@ -105,6 +108,7 @@ ex: `Weapon:on("PickUp", function(wep, pla) my_code_here... end)`
 
 * Get/SetLocation(Vector)
 * Get/SetRotation(Rotator)
+* SetInitialLocation(Vector)
 * GetAssetName()
 * BaseDamage - _property/number_
 * MinimumDamage - _property/number_
@@ -122,6 +126,7 @@ ex: `Weapon:on("PickUp", function(wep, pla) my_code_here... end)`
 
 * Get/SetLocation(Vector)
 * Get/SetRotation(Rotator)
+* SetInitialLocation(Vector)
 * PickUpWeapon(Weapon)
 * PickUpGrenade(Grenade)
 * PickUpItem(Item)
@@ -163,6 +168,7 @@ ex: `Weapon:on("PickUp", function(wep, pla) my_code_here... end)`
 
 * Get/SetLocation(Vector)
 * Get/SetRotation(Rotator)
+* SetInitialLocation(Vector)
 * GetAssetName()
 * SetCollision(number) - 0-2 (0 Normal, 1 StaticOnly, 2 NoCollision)
 * GetCollision()
@@ -171,6 +177,7 @@ ex: `Weapon:on("PickUp", function(wep, pla) my_code_here... end)`
 
 * Get/SetLocation(Vector)
 * Get/SetRotation(Rotator)
+* SetInitialLocation(Vector)
 * GetAssetName()
 * SetBodyColor(Color)
 * Set/GetBodyRoughness(number)
