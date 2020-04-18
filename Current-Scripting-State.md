@@ -1,5 +1,41 @@
 # WIP
 
+**Sample Code:**
+
+```
+-- List of Start Locations to spawn (like player_start)
+startLocations = {
+    Vector(1, 2, 3),
+    Vector(5, 3, 2)
+}
+
+-- Called when Players connect to the server
+Player:on("Spawn", function(player)
+    -- Spawns a Character
+    local newChar = Character()
+    
+    -- Possess the new Character
+    player:Possess(newChar)
+end)
+
+-- Called when Character respawns (spawn and/or respawn)
+Character:on("Respawn", function(character)
+    -- Pick a random start location
+    local location = startLocations[math.random(#startLocations)]
+
+    -- Sets the Initial Character's Location (location where the Character will spawn)
+    character:SetInitialLocation(location)
+end)
+
+-- Called when Player unpossess a Character
+Player:on("UnPossess", function(player, character, bIsPlayerDisconnecting)
+    if (bIsPlayerDisconnecting) then
+        -- Destroys the Character when player disconnects
+        character:Destroy()
+    end
+end)
+```
+
 ## Console Commands:
 `package run [package_name] [lua_code]`
 
