@@ -221,6 +221,7 @@ ex: `Weapon:on("PickUp", function(wep, pla) my_code_here... end)`
 * Set/GetGlassOpacity(number)
 * SetLightColor(Color)
 * GetPassengers()
+* GetPassenger(Seat)
 * Horn(bool)
 * SetCollision(number) - 0-2 (0 Normal, 1 StaticOnly, 2 NoCollision)
 * GetCollision()
