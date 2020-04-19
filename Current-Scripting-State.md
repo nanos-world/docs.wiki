@@ -45,7 +45,7 @@ Player:on("Spawn", function(player)
 	player:Possess(newChar)
 end)
 
--- Called when Character respawns (spawn and/or respawn)
+-- Called when Character respawns
 Character:on("Respawn", function(character)
 	-- Pick a random location
 	local location = getRandomStartLocation()
