@@ -35,7 +35,8 @@ end
 
 -- Called when Players connect to the server
 Player:on("Spawn", function(player)
-	-- Gets a Initial Location for the Character (it will always respawn at this position passed through the constructor, you can change this with SetInitialLocation)
+	-- Gets a Initial Location for the Character (it will always respawn at this position passed through the 
+	-- constructor, you can change this with SetInitialLocation)
 	local initialLocation = getRandomStartLocation()
 	
 	-- Spawns a Character
@@ -50,7 +51,9 @@ Character:on("Respawn", function(character)
 	-- Pick a random location
 	local location = getRandomStartLocation()
 	
-	-- Sets the Initial Character's Location (location where the Character will spawn). After the Respawn event, a call for SetLocation(InitialLocation) will be triggered. If you always want something to respawn at the same position you do not need to keep setting SetInitialLocation, this is just for respawning at random spots
+	-- Sets the Initial Character's Location (location where the Character will spawn). After the Respawn event, a 
+	-- call for SetLocation(InitialLocation) will be triggered. If you always want something to respawn at the same 
+	-- position you do not need to keep setting SetInitialLocation, this is just for respawning at random spots
 	character:SetInitialLocation(location)
 end)
 
