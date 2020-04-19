@@ -69,9 +69,11 @@ end)
 **Color**
 * R, G, B, A
 
-**Package** - _namespace_
+**Package** - _global variable_
 * GetName()
 * Require() _to include new .lua files_
+* .on("Load")
+* .on("Unload")
 
 ex: `Package.Require("my_lua_2_.lua")`
 
