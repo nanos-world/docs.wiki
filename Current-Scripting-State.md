@@ -129,7 +129,7 @@ _Consider the parameter only for set's Methods yeah i'm lazy_
 
 * Get/SetLocation(Vector)
 * Get/SetRotation(Rotator)
-* SetInitialLocation(Vector)
+* Get/SetInitialLocation(Vector)
 * GetAssetName()
 * SetCollision(number) - 0-2 (0 Normal, 1 StaticOnly, 2 NoCollision)
 * GetCollision()
