@@ -2,7 +2,7 @@
 
 **Sample Code:**
 
-```
+```lua
 -- List of Start Locations to spawn (like player_start)
 startLocations = {
     Vector(1, 2, 3),
