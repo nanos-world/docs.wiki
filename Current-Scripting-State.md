@@ -241,6 +241,9 @@ ex: `Weapon:on("PickUp", function(wep, pla) my_code_here... end)`
 * SetCollision(number) - 0-2 (0 Normal, 1 StaticOnly, 2 NoCollision)
 * GetCollision()
 
+* .on("Grab", Prop, Character)
+* .on("UnGrab", Prop, Character)
+
 **Vehicle**
 
 * Get/SetLocation(Vector)
